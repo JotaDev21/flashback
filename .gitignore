@@ -54,3 +54,8 @@ google-services.json
 teste.zip
 scratchpad/
 /tmp/
+
+.claude/
+CLAUDE.md
+AGENTS.md
+.openai/
